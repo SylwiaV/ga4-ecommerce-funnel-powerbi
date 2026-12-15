@@ -1,5 +1,5 @@
 # GA4 E-commerce Funnel & Channel Performance (BigQuery SQL + Power BI)
-Kontakt: LinkedIn
+**Contact:** [LinkedIn](in/sylwiavogel/)
 
 ## Business questions
 1. Where in the funnel do we lose most customers, and does mobile lose more than desktop?
