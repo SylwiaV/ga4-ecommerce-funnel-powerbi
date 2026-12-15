@@ -8,7 +8,7 @@ Contact: [LinkedIn](https://pl.linkedin.com/in/sylwiavogel)
 
 ## Data
 - **Source:** Google Merchandise Store, GA4 obfuscated sample (`bigquery-public-data.ga4_obfuscated_sample_ecommerce`)
-- **Period: **1 Nov 2020 – 31 Jan 2021, raw event-level data aggregated to ~360K sessions, 4,907 orders, $339K revenue
+- **Period:**1 Nov 2020 – 31 Jan 2021, raw event-level data aggregated to ~360K sessions, 4,907 orders, $339K revenue
 - **Limitations:** obfuscated values (`(data deleted)`, `<Other>`) grouped as "Anonymised"; revenue in whole dollars; incomplete tracking in early November (see Data quality)
 
 ## Tools
